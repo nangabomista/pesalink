@@ -1,0 +1,18 @@
+[project]
+name = "pesalink"
+authors = [
+    { name = "Finesoftafrika", email = "macharianyota@gmail.com"}
+]
+description = "Jenga (Finserve/Equity) API integration for sending money"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    "pycryptodome",
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.dev-dependencies]
