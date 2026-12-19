@@ -1,12 +1,14 @@
 [project]
 name = "pesalink"
 authors = [
-    { name = "Finesoftafrika", email = "macharianyota@gmail.com"}
+    { name = "Mista Nangabo", email = "nangabointerjit@gmail.com" }
 ]
-description = "Jenga (Finserve/Equity) API integration for sending money"
+description = "Jenga (Finserve/Equity) API integration for ERPNext supporting PesaLink interbank transfers, mobile wallets, Paybill, and Till disbursements."
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
+license = { text = "MIT" }
+keywords = ["frappe", "erpnext", "pesalink", "jenga", "finserve", "mpesa", "payments", "kenya"]
 dependencies = [
     "pycryptodome",
 ]
